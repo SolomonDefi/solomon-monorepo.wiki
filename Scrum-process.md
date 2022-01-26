@@ -1,0 +1,59 @@
+
+# Scrum process
+
+### Welcome to the scrum process within SolomonDefi. 
+
+> _This document will change as it evolves._
+
+  ---
+
+###  📅  Sprint/Milestones 👇🏻 
+
+We won't be running strict _**sprint iterations**_ and it will be more of a [kanban](https://www.atlassian.com/agile/kanban) style. However, issues will still be planned and put in the sprint column in order to achieve some goals and milestones. As seen below we have the standard scrum agile ceremonies documented and the process will be run ***as async as possible*** in slack, Github issues, and Github boards.
+
+The [kanban board](https://github.com/orgs/ChoiHoldings/projects/3) includes some additional columns than a regular kanban board:
+ 
+
+***
+
+
+
+  ---
+
+### 🎯 Standups👇🏻 
+
+Standups are **100% async and done in slack**, we have a standup reminder bot that should be calibrated to your local timezone (_9 am your time_). See the [#standups](https://choi-holdings.slack.com/archives/C02MMAH8JRL) room for details.
+
+The ask is that we use this room for more than status updates. The hope is that we utilize threads as much as possible here as the output of one person's work will be the input for others during feature development.
+
+![Screen Shot 2021-12-03 at 10 29 37 AM](https://user-images.githubusercontent.com/444888/144646595-d9c34680-b43b-4d13-8074-198d2ec8c350.png)
+
+
+---
+
+
+### 📰  Grooming & planning 👇🏻 
+
+Grooming & planning will be done in slack async. Please see the [#grooming-planning](https://choi-holdings.slack.com/archives/C02N7KD5DSS) room for more deatils.
+
+We have a grooming-bot :robot: that will remind the team 3-4 days before the sprint starts to groom work that has been selected for the next sprint.
+
+  
+
+![Screen Shot 2021-12-03 at 9 03 41 AM](https://user-images.githubusercontent.com/444888/144633895-b80bb90c-a6f6-4ad1-aea4-69569f0b7a84.png)
+
+  
+
+
+These issues will be located in the [Ready to be groomed](https://github.com/orgs/ChoiHoldings/projects/3) swimlane/column. The team will have 48 hours from the time the bot reminder goes out to when we close grooming and start on the sprint planning itself.
+
+  
+
+![Screen Shot 2021-12-03 at 8 55 54 AM](https://user-images.githubusercontent.com/444888/144633715-37eabcf7-6adc-4e5d-96b8-13871a10a588.png)
+
+
+---
+
+  
+
+### ✅  Issue creation 👇🏻 
