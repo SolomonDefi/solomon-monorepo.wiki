@@ -36,38 +36,26 @@ The [kanban board](https://github.com/SolomonDefi/solomon-monorepo/projects/1) i
 
 ### 🎯 Standups👇🏻 
 
-Standups are **100% async and done in slack**, we have a standup reminder bot that should be calibrated to your local timezone (_9 am your time_). See the [#standups](https://choi-holdings.slack.com/archives/C02MMAH8JRL) room for details.
+Standups are **100% async and done in slack**, we have a standup reminder bot that notifies at 2 PM (Hong Kong and Taiwan time), Monday to Friday. See the [#asia-team-standups](https://samatech-workspace.slack.com/archives/C02FX7SMMDW) room for details.
 
-The ask is that we use this room for more than status updates. The hope is that we utilize threads as much as possible here as the output of one person's work will be the input for others during feature development.
-
-![Screen Shot 2021-12-03 at 10 29 37 AM](https://user-images.githubusercontent.com/444888/144646595-d9c34680-b43b-4d13-8074-198d2ec8c350.png)
-
+![Screen Shot 2022-01-26 at 3 57 23 PM](https://user-images.githubusercontent.com/10204578/151124465-f1e85421-f6ab-448d-8a1d-b049f999e47a.png)
 
 ---
 
 
 ### 📰  Grooming & planning 👇🏻 
 
-Grooming & planning will be done in slack async. Please see the [#grooming-planning](https://choi-holdings.slack.com/archives/C02N7KD5DSS) room for more deatils.
-
-We have a grooming-bot :robot: that will remind the team 3-4 days before the sprint starts to groom work that has been selected for the next sprint.
+Grooming will be done in slack async. Please see the [#grooming-planning](https://samatech-workspace.slack.com/archives/C02FBA0PM5E) room for more details.
 
   
-
-![Screen Shot 2021-12-03 at 9 03 41 AM](https://user-images.githubusercontent.com/444888/144633895-b80bb90c-a6f6-4ad1-aea4-69569f0b7a84.png)
-
-  
-
-
-These issues will be located in the [Ready to be groomed](https://github.com/orgs/ChoiHoldings/projects/3) swimlane/column. The team will have 48 hours from the time the bot reminder goes out to when we close grooming and start on the sprint planning itself.
+These issues will be located in the [Ready to be groomed](https://github.com/SolomonDefi/solomon-monorepo/projects/1) swimlane/column. The  team will have 48 hours starting from 3 PM Wednesday to 3 PM Friday every other week.
 
   
+<img width="1113" alt="Screen Shot 2022-01-26 at 4 22 01 PM" src="https://user-images.githubusercontent.com/10204578/151127856-656e024e-a873-4b0f-96bd-cdcf529d12c3.png">
 
-![Screen Shot 2021-12-03 at 8 55 54 AM](https://user-images.githubusercontent.com/444888/144633715-37eabcf7-6adc-4e5d-96b8-13871a10a588.png)
+
+Planning for a milestone will also be done in slack async from time to time.
 
 
 ---
 
-  
-
-### ✅  Issue creation 👇🏻 
