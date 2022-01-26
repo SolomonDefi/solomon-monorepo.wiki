@@ -48,7 +48,7 @@ Standups are **100% async and done in slack**, we have a standup reminder bot th
 Grooming will be done in slack async. Please see the [#grooming-planning](https://samatech-workspace.slack.com/archives/C02FBA0PM5E) room for more details.
 
   
-These issues will be located in the [Ready to be groomed](https://github.com/SolomonDefi/solomon-monorepo/projects/1) swimlane/column. The  team will have 48 hours starting from 3 PM Wednesday to 3 PM Friday every other week.
+These issues will be located in the [Ready to be groomed](https://github.com/SolomonDefi/solomon-monorepo/projects/1) swimlane/column. The  team will have 72 hours starting from 3 PM Tuesday to 3 PM Friday every other week.
 
   
 <img width="1113" alt="Screen Shot 2022-01-26 at 4 22 01 PM" src="https://user-images.githubusercontent.com/10204578/151127856-656e024e-a873-4b0f-96bd-cdcf529d12c3.png">
