@@ -14,7 +14,16 @@ We won't be running strict _**sprint iterations**_ and it will be more of a [kan
 The [kanban board](https://github.com/SolomonDefi/solomon-monorepo/projects/1) includes some additional columns than a regular kanban board:
  
 
+![Screen Shot 2022-01-26 at 1 41 26 PM](https://user-images.githubusercontent.com/10204578/151112197-4d9f25fe-ae2c-469e-aef7-e62de493c419.png)
 
+* Icebox
+* Ready to be groomed
+* Product Backlog
+* Sprint Backlog
+* In Progress
+* Blocked/Waiting
+* Review/QA
+* Done
 
   ---
 
