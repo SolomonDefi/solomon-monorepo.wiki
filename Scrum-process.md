@@ -11,10 +11,8 @@
 
 We won't be running strict _**sprint iterations**_ and it will be more of a [kanban](https://www.atlassian.com/agile/kanban) style. However, issues will still be planned and put in the sprint column in order to achieve some goals and milestones. As seen below we have the standard scrum agile ceremonies documented and the process will be run ***as async as possible*** in slack, Github issues, and Github boards.
 
-The [kanban board](https://github.com/orgs/ChoiHoldings/projects/3) includes some additional columns than a regular kanban board:
+The [kanban board](https://github.com/SolomonDefi/solomon-monorepo/projects/1) includes some additional columns than a regular kanban board:
  
-
-***
 
 
 
