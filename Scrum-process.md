@@ -7,7 +7,7 @@
 
   ---
 
-###  📅  Sprint/Milestones 👇🏻 
+###  📅  Sprints/Milestones 👇🏻 
 
 We won't be running strict _**sprint iterations**_ and it will be more of a [kanban](https://www.atlassian.com/agile/kanban) style. However, issues will still be planned and put in the sprint column in order to achieve some goals and milestones. As seen below we have the standard scrum agile ceremonies documented and the process will be run ***as async as possible*** in slack, Github issues, and Github boards.
 
