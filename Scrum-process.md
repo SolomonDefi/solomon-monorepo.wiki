@@ -45,6 +45,8 @@ Standups are **100% async and done in slack**, we have a standup reminder bot th
 
 ### 📰  Grooming & planning 👇🏻 
 
+_**Grooming & planning are on hold for now until they become necessary. This part can be skipped for the monment.**_
+
 Grooming will be done in slack async. Please see the [#grooming-planning](https://samatech-workspace.slack.com/archives/C02FBA0PM5E) room for more details.
 
   
